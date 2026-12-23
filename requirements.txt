@@ -1,0 +1,3 @@
+# 运行正文代码所需的第三方包（tools/check_code.py）
+numpy==2.2.3
+pandas==2.2.3
